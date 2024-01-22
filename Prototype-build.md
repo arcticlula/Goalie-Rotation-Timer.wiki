@@ -16,6 +16,8 @@ After choosing these two boards we're only missing a buzzer, a battery and some 
 
 _All batteries used in my projects were salvaged, mainly from vapes - i have way too much, even though i don't smoke anymore, my friends give me theirs after using._
 
+## Development
+
 The following images are from the prototype build itself.
 
 <img alt="I really don't smoke anymore, that box is for storage" src="https://github.com/arcticlula/Goalie-Rotation-Timer/assets/22312140/e2a9d43e-68e6-4805-a506-07d5a8bc479d" width="700">
@@ -67,9 +69,16 @@ Had to desolder the board and scrap the circuit, redid it in the same perfboard 
 <img src="https://github.com/arcticlula/Goalie-Rotation-Timer/assets/22312140/26bc4bea-9e09-4147-adfc-899725452b47" width="500">
 <img src="https://github.com/arcticlula/Goalie-Rotation-Timer/assets/22312140/9582181e-a24a-4924-9c5f-a02877b071f8" width="500">
 
-After i soldered everything in place i started to spend a little more time in the software. With the adc working nicely i eventually had a problem where the battery seemed to discharge almost immediately - so, i had a short most likely. 
-One thing came back to haunt me and ofc it had to be, once again, me forgetting i had the option to remove the esp32. The short was due to the way i was inserting/removing the battery, it was scraping inside since it's a really tight fit and it was realising battery juices.
-I removed the battery but the esp32 board stopped working. I tried to reprogram it but to no avail, it would just keep connecting and disconnecting to the pc. It was now that i finally "discovered" i could remove the board, and so i did. I started by cleaning it up but it still wasn't working, the battery juices were shorting some pins. I ended up using some flux and tried to heat and resolder the affected part.
+After i soldered everything in place i spent a little more time developing the software. With the adc working nicely, i eventually had a problem where the battery seemed to discharge almost immediately - so, i had a short most likely. 
+
+
+One thing came back to haunt me and of course it had to be, once again, me forgetting i had the option to remove the esp32. 
+The short was due to the way i was inserting/removing the battery, it was scraping inside (since it's a really tight fit) and it was releasing yummy battery juices all over.
+
+I removed the battery but the esp32 board stopped working. I tried to reprogram it but to no avail, it would just keep connecting and disconnecting to my pc. It was now that i finally "discovered" i could indeed remove the board, and so i did. 
+
+I started by cleaning it up but it still wasn't working, the battery juices were shorting some pins. I ended up using some flux and tried to heat and resolder the affected part.
+
 To my surprise it actually worked, i reassembled everything and added a dip switch to the (new) battery.
 
 
