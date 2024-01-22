@@ -1,5 +1,5 @@
 # Prototype
-Decided to create a prototype after testing the minimum on the breadboard (forgot to take pictures at the time).
+Decided to create a prototype after testing the minimum build on the breadboard (forgot to take some pictures at the time).
 ## Requirements
 The minimum build would be a device that has at least a buzzer - besides a microcontroller/IC of course. 
 
