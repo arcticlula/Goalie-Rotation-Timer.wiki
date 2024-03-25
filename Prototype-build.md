@@ -6,7 +6,8 @@ The minimum build would be a device that has at least a buzzer - besides a micro
 Ended up using an esp32-c3 [board](https://github.com/01Space/ESP32-C3-0.42LCD) with a 0.42in screen, since it was easier to develop with an integrated screen.
 Since i'll be using a battery, the next step was to get a board to deal with the battery charging and, possibly, to output a fixed voltage (This ended up being kinda mandatory since the buzzer output was too low with the provided 3.3V from the esp32).
 
-<img alt="esp32-c3 board" src="https://github.com/01Space/ESP32-C3-0.42LCD/blob/main/image/ESP32-C3-0.42LCD.jpg" width="500">
+<img alt="esp32-c3 board" src="https://github.com/arcticlula/Goalie-Rotation-Timer/assets/22312140/81f280e0-375d-4bf1-97c2-28fef3d92b72" width="500">
+
 <img alt="Charging and step-up module" src="https://github.com/arcticlula/Goalie-Rotation-Timer/assets/22312140/017743f1-754f-44a7-aba3-7ef439c2b6d2" width="500">
 
 
